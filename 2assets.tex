@@ -1,0 +1,44 @@
+\section{Hive Assets}
+
+\subsection{Assets}
+
+The HIVE network comes with two classes of cryptocurrency assets named {\it HIVE} and {\it Hive Backed Dollars} (HBD). Moreover, HIVE exists both under a liquid form (simply called HIVE) and a staked form (called {\it Hive Power}). HIVE is the liquid currency of the Hive ecosystem. It may be traded, staked, bought, and sold. Hive Backed Dollars are intended to be pegged to the United States Dollar (USD) at a one to one rate. 
+
+Hive Power (HP), the staked form of HIVE, is vested during a process referred to as a "{\it power up}". Upon being powered up, Hive Power can then be entirely or partially un-staked at will, in a process referred to as a "{\it power down}". Staked HIVE then returns to its liquid form ({\it i.e.}~HIVE) in equal amounts over 13 weeks period, with a segment delivered every 7 days. 
+
+\subsection{Bandwidth and Resource Credits}
+Instead of relying on transaction fees, Hive uses a fee-less system that leverages rechargeable Resource Credits (RC). In this framework, each account holds a given amount of credits related to its stake. Those credits are then consumed when transactions are executed on the blockchain and automatically recovered with time. The amount of Hive Power attached to a given account determines its level of stake and allows for the calculation of the associate bandwidth. The latter indicates how much a given account could transact within a specific period of time and originates from the available Resource Credits of account that are displayed as mana. 
+
+Resource Credits self-replenish at a rate of 20\% per 24 hours. Such a replenishment rate acts as a self-limiter and requires the account to stake an amount of HIVE directly proportional to the account's purpose and intent of use. An account that projects a higher rate of use will need more Hive Power than an account that rarely transacts.
+
+Resource Credits are used up by different forms of transactions at different rates. A transaction that involves the post of a paragraph of textual material will deplete more mana than a transaction consisting in an asset transfer. The amount of mana required to transact is also impacted by the number of transactions during the time of use. Transactions made on-peak consume more resources than those made during low usage periods.  
+
+No account is entirely prevented from issuing a transaction should it be created with no investment or provisioning through a delegation (see below). Accounts that hence have 0~HP Power may still issue transactions, although the number of transactions is small and varies as per time of use and load. For example, an account with 0~HP may have enough Resource Credits to successfully issue 2 textual posts or about 17 transfers during a specific period of use. In this way, Hive removes one of the biggest entry barriers for users and developers.
+
+\subsection{Delegation}\label{sec:delegations}
+Hive Power may be temporarily lent to other accounts using a feature called "delegation". Delegated HP may be granted to other accounts for any length of time. The retraction of an existing delegation takes a total of five days to return to its origin wallet.
+
+Delegated HP is not counted as deduced from the delegator's stake in respect to governance-level impact (see section~\ref{sec:technical}), but in contrast no longer amounts towards their bandwidth and Resource Credit totals. In contrast, delegated HP raises the recipient account's bandwidth and Resource Credits for the duration of the delegation, but does not augment their own pre-existing stake in regards to governance-level impact. The significance of the stake is retained by the delegation originator. 
+
+\subsection{Allocation and Initial Supply, Inflation and End Supply}
+Hive started out with the replicated supply derived from a snapshot of Steem. Based on common PoS theory~\cite{buterin2017casper}, stake that partook in the centralization attack on Steem was excluded from the initial distribution to protect the new chain from any potential future 51\% attack\footnote{Interestingly, the creation of Hive was the first time in blockchain history that a full-scale migration was applied as a mitigation, speaking to the viability of Proof of Stake blockchains to recover from 51\% attacks.}. All accounts, excepted those who explicitly influenced the DPoS security failure, received an initial supply of HIVE, HBD and HP directly mirroring their existing balances on Steem. The balance snapshot was taken at the time of the hardfork that created Hive.
+
+Hive's self-reducing inflation rate is one of its key monetary features and translates to a downward pressure on minting. The inflation rate decreases with every 250,000 blocks by 0.01\%, which is approximately 0.5\% per year, until it reaches 0.95\%. 
+
+Hive inflation is distributed in the following manner:
+\begin{enumerate}
+\item 65\% is used to fill the reward pool (which is split in equal portions between content producers and curators);
+\item 15\% goes to HP stakeholders;
+\item 10\% goes to the witnesses for block signing;
+\item 10\% goes to the Decentralized Hive Fund (see the next subsection).
+\end{enumerate}
+
+There is no pre-defined known value limit to Hive supply. The supply is dependent on the inflation rate.
+
+\subsection {Decentralized Hive Fund}
+The Decentralized Hive Fund (DHF) is a proposal-based DPoS financing and monetization alternative. The DHF places the consensus behind direct financing of development and other ecosystem-positive projects into the hands of the stakeholders. The distribution of the DHF is decentralized by design. Support for a proposal is calculated based on the total stake in support of that proposal. When a user opts to support a number of proposals, their stake is divided amongst the proposals equally. Should they support only one proposal, their stake will remain concentrated. This prevents one single large stakeholder from influencing the remuneration of numerous proposals and creates a level playing field. 
+
+Proposal funding is released when the total value of that supporting stake surpasses the stake behind a benchmark proposal. The benchmark proposal itself may vertically traverse the rankings as per the amount of its supporting stake. The payments are distributed on a hourly schedule over a set period of time as specified upon launch of each proposal. 
+
+The DHF is funded by a 10\% portion of the overall inflation. 
+
