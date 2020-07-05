@@ -1,0 +1,55 @@
+\section{Block Production, Signing and Consensus}\label{sec:technical}
+
+\subsection{Delegated Proof of Stake}
+Delegated Proof of Stake (DPoS) is the consensus algorithm behind Hive. In a DPoS algorithm, the selection of block producers and all other consensus-based functions are decided based on the weight of staked funds supporting them. Stakeholders hold the highest prominence in DPoS. DPoS consensus is considered to be the most inclusive and the least centralized of all the blockchain protocols.\footnote{Holbrook, J. (2020). Architecting Enterprise Blockchain Solutions (p.128). Sybex.}
+DPoS was first invented by Dan Larimer, the founder of BitShares, as a functional alternative to the Proof of Work system introduced with Bitcoin. Other DPoS blockchains include BitShares, Peer Plays, Steem, Scorum, and EOS; all originally based on the Graphene framework.
+
+\subsubsection{Addressing 51\% Attacks}
+A 51\% attack can occur on a DPoS blockchain when a single stakeholder takes control of 51\% or more of staked assets. Hive was originally created as a direct result of a 51\% attack on the Steem blockchain orchestrated by the founding company Steemit Inc through unprecedented collusion. Due to its direct experience with the pattern, warning signs, capabilities and results of such attacks, the Hive decentralized community is regularly monitoring for any plausible signs of same. Should one stakeholder gain considerable stake on Hive, other stakeholders will amplify their own stake. Decentralization ensures that no one stakeholder may hold other stakeholders under direct control. This will continuously result in the application of the Balance of Power where no one stakeholder may gain irreversible supremacy.  
+
+\subsection{Protocol Changes}
+Hardforks and key protocol changes must be accepted by 17 out of 20 consensus witnesses who accept or reject code changes by upgrading their nodes. Protocol changes will not be applied and take effect until this consensus is reached. All protocol changes are proposed, developed, prepared for and implemented through a transparent and collaborative team-working environment. They are entirely open source from initiation to their final release. 
+
+\subsection{Production Ordering}
+Blocks are produced at 3 second intervals and are signed by “Witnesses” selected based on the total weight of the Hive Power supporting them through individual approvals. There are 20 consensus witnesses that are granted block signing operations on a rotating schedule. 
+
+Every account may select up to 30 witnesses for approval, during which process it adds to the support each witness receives. The witnesses are ranked in priority based on the total amount of staked support they presently receive. While the 20 consensus witnesses have an equal opportunity to sign blocks, witnesses ranked 21 and further are treated as backup witnesses. The number of signing opportunities they receive is directly proportional to the staked support behind them. 
+
+Should a witness be unable to sign a block due to operating on a protocol version incompatible with the main chain or due to any other technical issue, the signing opportunity will be automatically granted to the next scheduled witness. The block will be signed but the witness itself will be recorded on chain as have missed a block. Missed blocks do not impact the blockchain in any significant ways and are thus not an exploitable attack vector. 
+
+\subsection{Price Feed Consensus}
+Hive witnesses are responsible for dependable and consistent price feeds. 
+
+The purpose of price feeds is to promote: 
+\begin{enumerate}
+\item    Exchange rate stability
+\item    Price accuracy
+\item    Dependable monetary policy
+\end{enumerate}
+
+\subsection{Node Types}
+There are several different types of nodes on Hive that are run by decentralized community members. These nodes are operated with different configurations and with the goal of optimizing resources and accessibility. 
+
+\begin{enumerate}
+\item Witness Nodes: A witness node is used for signing blocks.
+\item Seed Nodes: A seed node allows external peer-to-peer (P2P) connections.
+\item API Nodes: An API node is any node that allows external remote procedure call (RPC) connections. It may have a selection of plugins.
+\item Full Nodes: A full node is a node that allows external RPC connections. It is described as "full" as it has a complete list of plugins enabled. Some plugins, such as Account History, are particularly resource-intensive.
+\end{enumerate}
+
+\subsection{Keys}
+There are private and public key pairs on Hive. All key pairs are directly derived from the master password. Changing the master password regenerates the key pairs. Public keys are openly available on the blockchain while their private counterparts are only granted to the account owner. Both pairs are required to validate a transaction.
+
+\subsubsection{Key Hierarchy} 
+Hive uses a weighted hierarchy of keys:
+\begin{enumerate}
+\item Owner Key: Used for recovering accounts and regenerating other keys as well as setting a new master password.
+\item Active Key: Used to transfer and manage funds, vote for witnesses or approve DHF proposals.
+\item Posting Key: Used to broadcast posting transactions.
+\item Memo Key: Used for decrypting encrypted messages within the memo parameter of fund transfers.
+\end{enumerate}
+
+Witnesses use their accounts to generate an additional key called a Signing Key. That key is used to indicate that a witness is available for block production. A default Signing Key may be broadcast to disable a witness. 
+
+\subsubsection{Trustee System and Recovery}
+Where an account is compromised through phishing or a similar theft and its keys are changed without the owner's consent, it may be recovered by its Trustee Account. The default trustee of an account is the account that created it in the first place. Upon its creation, a new account may broadcast a transaction requesting a different Trustee. The trustee change takes 30 days to reach finality. Recovery is only possible where the period between the master password change and the recovery itself is less than 30 days. 
