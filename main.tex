@@ -1,0 +1,50 @@
+\documentclass[aps,onecolumn,amsmath,amsfonts,nofootinbib,secnumarabic]{revtex4-1}
+\usepackage[utf8]{inputenc}
+\usepackage{color,graphicx,hyperref,amssymb}
+\usepackage{setspace}
+
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=magenta,filecolor=magenta,
+  urlcolor=cyan}
+
+%%% Somme commands
+\definecolor{darkmagenta}{rgb}{0.55, 0.0, 0.55}
+\newcommand{\mycomment}[1]{\textbf{\color{darkmagenta}[Mycomment: #1]}}
+
+\begin{document}
+
+%%%%%%%%%%%% Cover Page %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\title{Hive: Fast. Scalable. Powerful. The Blockchain for Web 3.0}
+\author{Decentralized Hive Ecosystem }
+\date{\today}
+\begin{abstract}
+ Some abstract to be added later on...
+\end{abstract}
+
+\maketitle
+
+%%%%%%%%%%%% Table of Contents %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\tableofcontents 
+\addtocontents{toc}{~\hfill\textbf{Page}\par}
+\newpage
+
+%%%%%%%%%%%% Sections %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{1introduction}
+
+\input{2assets}
+
+\input{3technical}
+
+\input{4development}
+
+\input{5ecosystem}
+
+\input{6conclusion}
+
+%%%%%%%%%%%% Bibliography %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\bibliographystyle{utphys}
+\bibliography{bib}
+
+\end{document}
