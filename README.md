@@ -6,10 +6,6 @@ Whitepaper for the Hive ecosystem and blockchain.
 
 This is the final draft version pending finalization.
 
-## Directories
-
-- 'Whitepaper' is the main folder containing all the relevant files that make up the whitepaper document
-
 ## Building
 
 Build according with however you prefer to compile. 
@@ -41,3 +37,12 @@ This is the final version.
 ## Contributing
 
 Contributions are presently closed. 
+
+# Working Copies
+
+Rough drafts and 'scratch sheet' type documents can be found here prior to being uploaded to Gitlab: [GitHub](https://github.com/gryter/general-docs)  
+
+# Directories
+
+- 'Whitepaper' is the main folder containing all the relevant files that make up the whitepaper document
+- 'Technical Vision' is the main folder of the Hive technical vision one-page document
