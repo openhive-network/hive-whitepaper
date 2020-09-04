@@ -2,17 +2,21 @@
 
 Whitepaper for the Hive ecosystem and blockchain. 
 
-# How to Build
+# Version
 
-Coming soon. 
+This is the final draft version pending finalization.
+
+# Building
+
+Build according with however you prefer to compile. 
 
 # Reviewing
 
-You can see the compiled draft in Overleaf at the following link: 
+You can see the compiled version in Overleaf at the following link: 
 
 https://www.overleaf.com/read/crsmprsmtmxj
 
-Both versions of the whitepaper draft will be updated as changes are made. 
+Both versions of the whitepaper will be updated as changes are made. 
 
 # Contributing
 
