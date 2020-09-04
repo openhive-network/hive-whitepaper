@@ -6,6 +6,10 @@ Whitepaper for the Hive ecosystem and blockchain.
 
 This is the final draft version pending finalization.
 
+# Directories
+
+- 'Whitepaper' is the main folder containing all the relevant files that make up the whitepaper document
+
 # Building
 
 Build according with however you prefer to compile. 
