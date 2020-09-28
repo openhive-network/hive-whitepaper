@@ -5,7 +5,7 @@ Delegated Proof of Stake (DPoS) is the consensus algorithm behind Hive. In a DPo
 DPoS was first invented by Dan Larimer as a functional alternative to the Proof of Work system introduced with Bitcoin. Other prominent DPoS blockchains include BitShares and EOS; they are originally based on Larimer's Graphene framework.
 
 \subsubsection{Addressing 51\% Attacks}
-A 51\% attack may occur on a DPoS blockchain when a single stakeholder takes direct or indirect control of 51\% or more of staked assets. Hive was originally created as a direct result of a 51\% attack on the Steem blockchain committed by the founding company Steemit Inc. through unprecedented collusion. Due to its direct experience with the pattern, warning signs, capabilities and results of such attacks, the Hive decentralized community is regularly monitoring for any such attacks. 
+A 51\% attack may occur on a DPoS blockchain when a single stakeholder takes direct or indirect control of 51\% or more of staked assets. Hive was originally created as a direct result of a 51\% attack on the Steem blockchain committed by the founding company Steemit Inc. through unprecedented collusion. Due to its direct experience with the pattern, warning signs, capabilities and results of such attacks, the Hive decentralized community is regularly monitoring for any such attacks. Additionally, Hive has taken steps to deter and mitigate 51\% attacks at the blockchain level through governance provisions, including delayed voting with any newly-staked HP. 
 
 \subsection{Protocol Changes}
 Hardforks and key protocol changes are accepted by 17 out of 20 consensus witnesses. Witnesses accept protocol changes by updating their nodes or reject them by continuing to run the present version. Protocol changes will not be applied and take effect until consensus is reached. All protocol changes are proposed, developed, prepared for and implemented through a transparent and collaborative team-working environment. They are entirely open source from initiation to their final release. 
@@ -37,12 +37,12 @@ There are several different types of nodes on Hive that are run by decentralized
 \end{enumerate}
 
 \subsection{Keys}
-There are private and public key pairs on Hive. All key pairs are directly derived from the master password. Changing the master password regenerates the key pairs. Public keys are openly available on the blockchain while their private counterparts are only granted to the account owner. Both pairs are required to validate a transaction.
+There are private and public key pairs on Hive. All key pairs are directly derived from a password or passphrase, which in itself is not a key. Changing the password regenerates the key pairs. Public keys are openly available on the blockchain while their private counterparts are only granted to the account owner. Both pairs are required to validate a transaction.
 
 \subsubsection{Key Hierarchy} 
 Hive uses a weighted hierarchy of keys:
 \begin{enumerate}
-\item Owner Key: Used for recovering accounts and regenerating other keys as well as setting a new master password.
+\item Owner Key: Used for recovering accounts and regenerating other keys as well as setting a new password.
 \item Active Key: Used to transfer and manage funds, vote for witnesses or approve DHF proposals.
 \item Posting Key: Used to broadcast posting transactions.
 \item Memo Key: Used for decrypting encrypted messages within the memo parameter of fund transfers.
@@ -51,4 +51,4 @@ Hive uses a weighted hierarchy of keys:
 Witnesses use their accounts to generate an additional key called a Signing Key. That key is used to indicate that a witness is available for block production and is unique to that witness. A default, static Signing Key may be broadcast by a witness account to disable itself as block signatory. This lets the blockchain know to not schedule that witness in the production order. To resume block signing, the witness must broadcast its unique Signing Key again. 
 
 \subsubsection{Trustee System and Recovery}
-Where an account is compromised through phishing or a similar theft and its keys are changed without the owner's consent, it may be recovered by its Trustee Account. The default trustee of an account is the account that created it in the first place. Upon its creation, a new account may broadcast a transaction requesting a different Trustee. The trustee change takes 30 days to reach finality. Recovery is only possible where the period between the master password change and the recovery itself is less than 30 days. 
+Where an account is compromised through phishing or a similar theft and its keys are changed without the owner's consent, it may be recovered by its Trustee Account. The default trustee of an account is the account that created it in the first place. Upon its creation, a new account may broadcast a transaction requesting a different Trustee. The trustee change takes 30 days to reach finality. Recovery is only possible where the period between the password change or owner key regeneration and the recovery itself is less than 30 days. 
